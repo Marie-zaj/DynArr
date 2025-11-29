@@ -1,0 +1,3 @@
+﻿  DynamicArray.cpp
+C:\Users\Acer\source\repos\ExplicitConstF\ExplicitConstF\DynamicArray.cpp(99,1): error C4716: DynamicArray::operator--: должна возвращать значение
+C:\Users\Acer\source\repos\ExplicitConstF\ExplicitConstF\DynamicArray.cpp(94,1): error C4716: DynamicArray::operator++: должна возвращать значение
